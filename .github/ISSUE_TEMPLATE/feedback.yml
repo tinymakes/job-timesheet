@@ -1,0 +1,26 @@
+name: Test feedback
+description: Tell us what worked and what did not
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out names, addresses and other private details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you try, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing before you would use this every week?
+  - type: dropdown
+    id: used
+    attributes:
+      label: How often have you used it?
+      options: [Once, A few times, Most working days]
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
