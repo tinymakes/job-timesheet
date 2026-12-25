@@ -2,16 +2,20 @@
 
 **[Open the app](https://tinymakes.github.io/job-timesheet/)**
 
-A simple hours log for people who work on more than one job. Start a timer, stop it, and print the week.
+Know what every job really earned you. Track hours, materials and photos on site, then send a clean invoice from your phone.
 
-- Track hours by job, with breaks and notes
-- Add or fix times by hand, including night shifts
-- Print a weekly sheet with a signature line, save it as a PDF, or export CSV
-- Your times stay on your device. No account, no ads, no tracking
+- **Time:** start and stop a timer, add breaks, fix times by hand, see your week
+- **Costs:** materials with markup, expenses with receipt photos, mileage, extra work the customer approved
+- **Profit:** what you really earn per hour on each job, after costs
+- **Paperwork:** estimates, invoices, deposits, payments and customer signatures, all as PDF
+- **Photos:** before, after and progress pictures, stored with the job
+- **Reports:** your year at a glance, plus CSV files for your accountant
 
-**This is an early test version.** Save a backup now and then, because clearing your browser data also clears your times.
+It works without signal. No account, no ads, no tracking. Your data stays on your device.
 
-It is a personal log. It is not payroll software, and it does not check labor law or overtime rules.
+**This is an early test version.** Save a backup now and then, because clearing your browser data also clears your jobs.
+
+It is not payroll or tax software, and it does not check labor law. Check with your accountant which details your invoices need.
 
 ## Help test it
 
@@ -27,5 +31,5 @@ TinyMakes builds small, useful things: apps, mods and tools. No accounts, no tra
 
 ## Privacy
 
-The app does not send your times anywhere. The web version is hosted on GitHub Pages, and GitHub may log your IP address when
+The app does not send your data anywhere. The web version is hosted on GitHub Pages, and GitHub may log your IP address when
 you open it. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).

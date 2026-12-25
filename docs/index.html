@@ -3,84 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Track hours, materials and photos per job, see what you really earn, and send a clean invoice. No account, works offline.">
+<meta name="theme-color" content="#14202b">
 <title>Job Timesheet</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<script src="theme-init.js"></script>
-<link rel="stylesheet" href="atelier.css">
+<link rel="modulepreload" href="web.js">
+<link rel="preload" href="web_bg.wasm" as="fetch" type="application/wasm" crossorigin>
 <link rel="stylesheet" href="app.css">
-<script type="module" src="app.js"></script>
+<script type="module" src="boot.js"></script>
 </head>
-<body class="at-seite">
-<main>
-  <h1 data-t="title"></h1>
-  <p id="msg" role="status" aria-live="polite"></p>
-
-  <section class="at-flaeche" id="timer" aria-labelledby="state">
-    <p id="state"></p>
-    <p id="clock" class="at-mono"></p>
-    <form id="run">
-      <label for="site" data-t="site"></label>
-      <input id="site" list="sites" maxlength="80" autocomplete="off" required>
-      <button class="at-knopf" data-art="haupt" id="go"></button>
-      <button type="button" class="at-knopf" data-art="zweit" id="discard" data-t="discard" hidden></button>
-    </form>
-    <datalist id="sites"></datalist>
-  </section>
-
-  <section class="at-flaeche" aria-labelledby="range">
-    <div class="bar">
-      <button class="at-knopf" data-art="zweit" id="prev" data-label="prev">←</button>
-      <h2 id="range"></h2>
-      <button class="at-knopf" data-art="zweit" id="next" data-label="next">→</button>
-    </div>
-    <p id="who" class="print"></p>
-    <ul id="list"></ul>
-    <dl id="sum"></dl>
-    <p id="sign" class="print" data-t="sign"></p>
-    <div class="acts">
-      <button class="at-knopf" id="add" data-t="add"></button>
-      <button class="at-knopf" data-art="zweit" id="print" data-t="print"></button>
-      <button class="at-knopf" data-art="zweit" id="csv" data-t="csv"></button>
-    </div>
-  </section>
-
-  <section class="at-flaeche data">
-    <h2 data-t="data"></h2>
-    <p data-t="dataHint"></p>
-    <label for="name" data-t="name"></label>
-    <input id="name" maxlength="80" autocomplete="name">
-    <div class="acts">
-      <button class="at-knopf" data-art="zweit" id="backup" data-t="backup"></button>
-      <button class="at-knopf" data-art="zweit" id="restore" data-t="restore"></button>
-      <input type="file" id="file" accept="application/json,.json" hidden>
-    </div>
-  </section>
-  <footer>
-    <span>TinyMakes</span>
-    <a href="https://github.com/tinymakes/job-timesheet/issues/new/choose" target="_blank" rel="noopener noreferrer" data-t="feedback"></a>
-  </footer>
-</main>
-
-<dialog id="dlg" aria-labelledby="dlgTitle">
-  <form id="form" method="dialog" novalidate>
-    <h2 id="dlgTitle"></h2>
-    <label for="fSite" data-t="site"></label><input id="fSite" name="site" list="sites" maxlength="80" autocomplete="off">
-    <label for="fDate" data-t="date"></label><input id="fDate" name="date" type="date">
-    <div class="pair">
-      <div><label for="fStart" data-t="from"></label><input id="fStart" name="start" type="time"></div>
-      <div><label for="fEnd" data-t="to"></label><input id="fEnd" name="end" type="time"></div>
-    </div>
-    <label for="fPause" data-t="pause"></label><input id="fPause" name="pause" type="number" min="0" step="1" inputmode="numeric">
-    <label for="fNote" data-t="note"></label><input id="fNote" name="note" maxlength="300">
-    <p id="err" role="alert"></p>
-    <div class="acts">
-      <button class="at-knopf" data-art="haupt" data-t="save"></button>
-      <button type="button" class="at-knopf" data-art="zweit" id="cancel" data-t="cancel"></button>
-      <button type="button" class="at-knopf" data-art="zweit" id="del" data-t="del"></button>
-    </div>
-  </form>
-</dialog>
+<body>
+<div id="msg" role="status" aria-live="polite"></div>
+<main id="app"><noscript>This app needs JavaScript and WebAssembly.</noscript></main>
 </body>
 </html>
