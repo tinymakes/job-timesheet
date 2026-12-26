@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Markup vs Margin Calculator for Contractors</title>
+<meta name="description" content="Free markup and margin calculator. Enter cost and markup to get the selling price and the real margin, or find the markup you need.">
+<link rel="canonical" href="https://tinymakes.github.io/job-timesheet/markup-calculator.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tools.css">
+<script type="module" src="tools.js"></script>
+</head>
+<body>
+<nav aria-label="Free tools"><a href="job-profit-calculator.html">Job profit</a><a href="markup-calculator.html" aria-current=page>Markup</a><a href="time-card-calculator.html">Time card</a><a href="contractor-invoice.html">Invoice</a></nav>
+<main>
+<h1>Markup and margin calculator</h1><p>Markup is added to your cost. Margin is the share of the price you keep. They are never the same number.</p><form data-tool="markup"><label>What it cost you<input name="cost" inputmode="decimal" value="420" ></label><label>Markup in %<input name="markup" inputmode="decimal" value="20" ></label><label>Or: margin you want in %<input name="target" inputmode="decimal" value="" placeholder="optional"></label><output></output></form><section><h2>Quick table</h2><table><tr><th>Markup</th><th>Margin</th><th>Cost 100 sells for</th></tr><tr><td>10%</td><td>9.1%</td><td>110</td></tr><tr><td>15%</td><td>13.0%</td><td>115</td></tr><tr><td>20%</td><td>16.7%</td><td>120</td></tr><tr><td>25%</td><td>20.0%</td><td>125</td></tr><tr><td>30%</td><td>23.1%</td><td>130</td></tr><tr><td>40%</td><td>28.6%</td><td>140</td></tr><tr><td>50%</td><td>33.3%</td><td>150</td></tr><tr><td>100%</td><td>50.0%</td><td>200</td></tr></table><p>Price = cost &times; (1 + markup). Margin = (price &minus; cost) &divide; price.</p></section>
+<section><h2>Questions</h2><details><summary>Why is a 20% markup not a 20% margin?</summary><p>20% on a cost of 100 gives a price of 120. The 20 you keep is 16.7% of 120.</p></details><details><summary>Which markup do I need for a 20% margin?</summary><p>25%. Divide the margin by one minus the margin: 0.20 / 0.80 = 0.25.</p></details></section>
+<section class="app"><h2>Do this for every job</h2><p>Job Timesheet tracks hours, materials and photos on site, shows your real pay per hour and makes the invoice. No account, no ads, works without signal.</p><a class="go" href="./">Open the free app</a></section>
+</main>
+<footer>Made by TinyMakes. Nothing you type here leaves your device. <a href="privacy.html">Privacy</a></footer>
+</body>
+</html>

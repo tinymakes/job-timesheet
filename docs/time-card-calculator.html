@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Time Card Calculator with Breaks: Weekly Hours and Pay</title>
+<meta name="description" content="Free time card calculator. Enter start, end and break for each day to get weekly hours in h:mm and decimal, plus pay.">
+<link rel="canonical" href="https://tinymakes.github.io/job-timesheet/time-card-calculator.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tools.css">
+<script type="module" src="tools.js"></script>
+</head>
+<body>
+<nav aria-label="Free tools"><a href="job-profit-calculator.html">Job profit</a><a href="markup-calculator.html">Markup</a><a href="time-card-calculator.html" aria-current=page>Time card</a><a href="contractor-invoice.html">Invoice</a></nav>
+<main>
+<h1>Time card calculator</h1><p>Enter start, end and break. Night shifts past midnight work too.</p><form data-tool="card"><fieldset><legend>Monday</legend><label>Start<input type="time" name="s0" value="08:00"></label><label>End<input type="time" name="e0" value="16:30"></label><label>Break (min)<input name="b0" inputmode="numeric" value="30"></label></fieldset><fieldset><legend>Tuesday</legend><label>Start<input type="time" name="s1"></label><label>End<input type="time" name="e1"></label><label>Break (min)<input name="b1" inputmode="numeric" value=""></label></fieldset><fieldset><legend>Wednesday</legend><label>Start<input type="time" name="s2"></label><label>End<input type="time" name="e2"></label><label>Break (min)<input name="b2" inputmode="numeric" value=""></label></fieldset><fieldset><legend>Thursday</legend><label>Start<input type="time" name="s3"></label><label>End<input type="time" name="e3"></label><label>Break (min)<input name="b3" inputmode="numeric" value=""></label></fieldset><fieldset><legend>Friday</legend><label>Start<input type="time" name="s4"></label><label>End<input type="time" name="e4"></label><label>Break (min)<input name="b4" inputmode="numeric" value=""></label></fieldset><fieldset><legend>Saturday</legend><label>Start<input type="time" name="s5"></label><label>End<input type="time" name="e5"></label><label>Break (min)<input name="b5" inputmode="numeric" value=""></label></fieldset><fieldset><legend>Sunday</legend><label>Start<input type="time" name="s6"></label><label>End<input type="time" name="e6"></label><label>Break (min)<input name="b6" inputmode="numeric" value=""></label></fieldset><label>Hourly rate (optional)<input name="rate" inputmode="decimal" value="" ></label><output></output></form><section><h2>Hours and minutes to decimal</h2><table><tr><th>Minutes</th><th>Decimal hours</th></tr><tr><td>5</td><td>0.08</td></tr><tr><td>6</td><td>0.10</td></tr><tr><td>10</td><td>0.17</td></tr><tr><td>15</td><td>0.25</td></tr><tr><td>20</td><td>0.33</td></tr><tr><td>30</td><td>0.50</td></tr><tr><td>40</td><td>0.67</td></tr><tr><td>45</td><td>0.75</td></tr><tr><td>50</td><td>0.83</td></tr></table><p>7 hours 45 minutes is 7.75 hours, not 7.45.</p></section>
+<section><h2>Questions</h2><details><summary>Does it calculate overtime?</summary><p>No. Overtime rules differ by country, state and contract. You get the plain total and can split it yourself.</p></details><details><summary>What if I work past midnight?</summary><p>Enter the real clock times. An end before the start counts as the next day.</p></details></section>
+<section class="app"><h2>Do this for every job</h2><p>Job Timesheet tracks hours, materials and photos on site, shows your real pay per hour and makes the invoice. No account, no ads, works without signal.</p><a class="go" href="./">Open the free app</a></section>
+</main>
+<footer>Made by TinyMakes. Nothing you type here leaves your device. <a href="privacy.html">Privacy</a></footer>
+</body>
+</html>

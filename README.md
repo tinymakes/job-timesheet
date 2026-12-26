@@ -17,6 +17,10 @@ It works without signal. No account, no ads, no tracking. Your data stays on you
 
 It is not payroll or tax software, and it does not check labor law. Check with your accountant which details your invoices need.
 
+## Free tools
+
+[Job profit calculator](https://tinymakes.github.io/job-timesheet/job-profit-calculator.html) · [Markup and margin](https://tinymakes.github.io/job-timesheet/markup-calculator.html) · [Time card with breaks](https://tinymakes.github.io/job-timesheet/time-card-calculator.html) · [What belongs on an invoice](https://tinymakes.github.io/job-timesheet/contractor-invoice.html)
+
 ## Help test it
 
 1. Use it for your real jobs over two weeks, even if it is only a few minutes a day.

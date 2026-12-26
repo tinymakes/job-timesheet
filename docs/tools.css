@@ -1,0 +1,26 @@
+@font-face { font-family: Display; src: url(fonts/operator-display.0566c7b4.woff2); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: Sans; src: url(fonts/operator-sans.8f93283d.woff2); font-weight: 100 700; font-display: swap; }
+:root { color-scheme: light dark; --bg: #f3f1ec; --card: #fff; --ink: #14202b; --soft: #51606d; --line: #d9d5cb; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e151c; --card: #18232e; --ink: #f1f4f6; --soft: #a7b4bf; --line: #2b3b49; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.1rem/1.6 Sans, system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1rem; background: #14202b; justify-content: center; }
+nav a { color: #f1f4f6; text-decoration: none; padding: .55rem .9rem; border-radius: 99px; }
+nav a[aria-current] { background: #ff7a1a; color: #14202b; font-weight: 600; }
+main { max-width: 42rem; margin: auto; padding: 1.2rem 1rem; }
+h1, h2 { font-family: Display, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); }
+form, section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.1rem; margin: 1.2rem 0; }
+h2 { margin: 0 0 .6rem; font-size: 1.35rem; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; }
+label { display: grid; gap: .25rem; align-content: end; font-weight: 600; }
+label { min-width: 0; }
+input { font: inherit; min-width: 0; min-height: 3rem; width: 100%; padding: .4rem .8rem; border: 1.5px solid #7b8794; border-radius: 12px; background: var(--bg); color: inherit; }
+fieldset { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .6rem; border: 0; border-top: 1px solid var(--line); padding: .4rem 0; min-width: 0; margin: 0; }
+output { grid-column: 1 / -1; background: #14202b; color: #f1f4f6; border-radius: 14px; padding: 1rem; font-size: 1.15rem; }
+output b { display: block; font: 700 2.4rem/1.2 Display, sans-serif; color: #ff7a1a; }
+table { border-collapse: collapse; width: 100%; } th, td { text-align: left; padding: .45rem; border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; padding: .6rem 0; }
+.app { background: #14202b; color: #f1f4f6; }
+.go { display: inline-block; background: #ff7a1a; color: #14202b; font-weight: 700; padding: .8rem 1.4rem; border-radius: 14px; text-decoration: none; }
+a { color: inherit; } footer { text-align: center; color: var(--soft); padding: 1rem 1rem 3rem; }

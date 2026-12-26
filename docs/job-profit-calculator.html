@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Job Profit Calculator: Your Real Hourly Rate</title>
+<meta name="description" content="Free job profit calculator for contractors. Enter price, materials, miles and hours to see what you really earn per hour.">
+<link rel="canonical" href="https://tinymakes.github.io/job-timesheet/job-profit-calculator.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tools.css">
+<script type="module" src="tools.js"></script>
+</head>
+<body>
+<nav aria-label="Free tools"><a href="job-profit-calculator.html" aria-current=page>Job profit</a><a href="markup-calculator.html">Markup</a><a href="time-card-calculator.html">Time card</a><a href="contractor-invoice.html">Invoice</a></nav>
+<main>
+<h1>What did this job really pay per hour?</h1><p>Enter what you charged and what it cost you. The result updates as you type.</p><form data-tool="profit"><label>Price you charged<input name="price" inputmode="decimal" value="1480" ></label><label>Materials<input name="materials" inputmode="decimal" value="420" ></label><label>Other costs (fees, rental, helpers)<input name="other" inputmode="decimal" value="0" ></label><label>Miles or km driven<input name="miles" inputmode="decimal" value="44" ></label><label>Your cost per mile or km<input name="mile" inputmode="decimal" value="0.70" ></label><label>Hours, including driving and paperwork<input name="hours" inputmode="decimal" value="16" ></label><output></output></form><section><h2>How it is calculated</h2><p><b>Left for you</b> = price &minus; materials &minus; other costs &minus; miles &times; cost per mile. Divide by all hours you spent.</p><p>Example: a fence for 1,480 with 420 in materials and 44 miles at 0.70 leaves 1,029.20. In 16 hours that is 64.33 per hour. If it takes 24 hours, it drops to 42.88.</p></section>
+<section><h2>Questions</h2><details><summary>Which hours should I count?</summary><p>All of them: work on site, driving, buying materials, writing the estimate and the invoice. Leaving them out is the usual reason a job looks better than it was.</p></details><details><summary>Is this my take-home pay?</summary><p>No. Income tax, insurance, tools and time off still come out of it. Use it to compare jobs with each other.</p></details><details><summary>What cost per mile should I use?</summary><p>Use your own number if you know it: fuel, tires, repairs and loss of value divided by miles. Many people use the mileage rate of their tax office as a rough guide.</p></details></section>
+<section class="app"><h2>Do this for every job</h2><p>Job Timesheet tracks hours, materials and photos on site, shows your real pay per hour and makes the invoice. No account, no ads, works without signal.</p><a class="go" href="./">Open the free app</a></section>
+</main>
+<footer>Made by TinyMakes. Nothing you type here leaves your device. <a href="privacy.html">Privacy</a></footer>
+</body>
+</html>
