@@ -1,5 +1,5 @@
 // Der Rollout ersetzt "dev" durch den Commit. So lädt jedes Gerät jede neue Fassung.
-const CACHE = 'job-timesheet-0c4f94ad77691622c46e4f54ae33570aa6f8da06';
+const CACHE = 'job-timesheet-bf23beb58a711d8ac992e144c10608c491cbda59';
 const FILES = ['./', 'index.html', 'boot.js', 'web.js', 'web_bg.wasm', 'app.css', 'icon.svg', 'manifest.webmanifest',
   'fonts/operator-display.0566c7b4.woff2', 'fonts/operator-sans.8f93283d.woff2'];
 addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => skipWaiting())));
