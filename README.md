@@ -2,12 +2,12 @@
 
 **[Open the app](https://tinymakes.github.io/job-timesheet/)**
 
-Know what every job really earned you. Track hours, materials and photos on site, then send a clean invoice from your phone.
+Look professional, even if it is just you. Write invoices and estimates with your own name, color and logo, and see what every job really earned you.
 
 - **Time:** start and stop a timer, add breaks, fix times by hand, see your week
 - **Costs:** materials with markup, expenses with receipt photos, mileage, extra work the customer approved
 - **Profit:** what you really earn per hour on each job, after costs
-- **Paperwork:** estimates, invoices, deposits, payments and customer signatures, all as PDF
+- **Paperwork:** estimates and invoices in a minute, no setup first. Also deposits, payments and customer signatures, all as PDF
 - **Photos:** before, after and progress pictures with captions, in a PDF report for the customer
 - **Reports:** your year at a glance, plus CSV files for your accountant
 
